@@ -1,0 +1,4 @@
+demographic_parity_diff,disparate_impact_ratio,attribute,perm_p_value,min_group_n
+0.5,0.0,region,0.14577084583083383,5
+0.4411764705882353,0.0,income_group,0.25674865026994603,3
+0.5833333333333334,0.2222222222222222,pop_tier,0.011397720455908818,12

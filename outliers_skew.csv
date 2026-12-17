@@ -1,0 +1,9 @@
+feature,skew,iqr_outlier_countries
+fixed_per100,-0.6315378038169651,
+dsl_share,0.9217891346916374,GRC
+cable_share,0.5826120841313277,
+fibre_share,0.4404984888207372,
+wireless_per100,0.8438759111172739,JPN
+d_fixed_per100,0.8081504760402657,CZE
+d_fibre_per100,0.8793849639493648,NZL
+d_wireless_per100,0.8114388874892872,ISR

@@ -1,0 +1,11 @@
+column,meaning
+location,ISO-3 country code (OECD = aggregate)
+country,Country name
+VAR,Indicator code
+variable,Indicator description
+time,Period (YYYY-Qn)
+Time,Period (Qn-YYYY)
+Unit_Code,Unit code (blank for some rows)
+unit,Unit text
+PowerCode,Power code (all Units)
+value,Observed value

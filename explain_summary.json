@@ -1,0 +1,6 @@
+{
+  "loo_accuracy_tree": 0.8378378378378378,
+  "loo_accuracy_logit": 0.972972972972973,
+  "tree_rules": "|--- fibre_share <= 0.43\n|   |--- d_fibre_per100 <= 3.46\n|   |   |--- class: 0\n|   |--- d_fibre_per100 >  3.46\n|   |   |--- class: 1\n|--- fibre_share >  0.43\n|   |--- class: 1\n",
+  "shap": false
+}

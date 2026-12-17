@@ -1,0 +1,24 @@
+VAR,description,unit,n_obs,min,max,country_coverage_pct
+BB-DATA-GB,"Mobile data usage per mobile broadband subscription, GB per month",GB per month / count,73,1.03,23.48,97.0
+BB-M2M,M2M/embedded mobile cellular subscriptions,GB per month / count,169,36534.0,317804119.0,92.0
+BB-P100-CAB,Broadband Cable suscriptions per 100 inhabitants,Per 100 inhabitants,179,0.244,23.122,95.0
+BB-P100-DSL,Broadband DSL suscriptions per 100 inhabitants,Per 100 inhabitants,189,1.035,39.048,100.0
+BB-P100-FIB,Broadband Fibre/LAN suscriptions per 100 inhabitants,Per 100 inhabitants,189,0.057,35.948,100.0
+BB-P100-M2M,M2M/embedded mobile cellular subscriptions per 100 inhabitants,GB per month / count,169,1.718,154.484,92.0
+BB-P100-OTH,Broadband Other suscriptions per 100 inhabitants,Per 100 inhabitants,129,0.001,14.254,70.0
+BB-P100-TOT,Total fixed broadband suscriptions per 100 inhabitants,Per 100 inhabitants,190,13.759,47.573,100.0
+BB-SUBS-CAB,Broadband Cable suscriptions,Subscriptions,179,879.0,150203087.0,95.0
+BB-SUBS-DSL,Broadband DSL suscriptions,Subscriptions,189,47388.0,158278227.0,100.0
+BB-SUBS-FIB,Broadband Fibre/LAN suscriptions,Subscriptions,189,6168.0,129147015.0,100.0
+BB-SUBS-OTH,Broadband Other suscriptions,Subscriptions,132,9.0,9983675.0,70.0
+BB-SUBS-TOT,Total fixed broadband suscriptions,Subscriptions,190,136120.0,442017858.0,100.0
+BBW-P100-DEDI,Data-only mobile broadband subscriptions per 100 inhabitants,Per 100 inhabitants,179,0.597,83.027,95.0
+BBW-P100-FIXW,Terrestrial fixed wireless subscriptions per 100 inhabitants,Per 100 inhabitants,154,0.001,14.859,81.0
+BBW-P100-SAT,Satellite subscriptions per 100 inhabitants,Per 100 inhabitants,104,0.001,0.607,59.0
+BBW-P100-STAN,Data and voice mobile broadband subscriptions per 100 inhabitants,Per 100 inhabitants,190,48.993,151.586,100.0
+BBW-P100-TOT,Total mobile broadband subscriptions per 100 inhabitants,Per 100 inhabitants,190,49.766,182.363,100.0
+BBW-SUBS-DEDI,Data-only mobile broadband subscriptions,Subscriptions,178,43200.0,160688872.0,95.0
+BBW-SUBS-FIXW,Terrestrial fixed wireless subscriptions,Subscriptions,154,110.0,9537623.0,81.0
+BBW-SUBS-SAT,Satellite subscriptions,Subscriptions,115,0.0,2279157.0,62.0
+BBW-SUBS-STAN,Data and voice mobile broadband subscriptions,Subscriptions,190,342170.0,1410344518.0,100.0
+BBW-SUBS-TOT,Total mobile broadband subscriptions,Subscriptions,190,403969.0,1565571619.0,100.0

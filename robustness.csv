@@ -1,0 +1,7 @@
+,ari_vs_final,n_changed
+all 8 features (incl. dsl_share),1.0,0.0
+robust scaling (median/IQR),0.6036786583716527,4.0
+quantile-rank transform,0.6036786583716527,4.0
+levels only (no growth features),0.7896702939743382,2.0
+excluding Poland (imputed row),0.8888888888888888,1.0
+"Ward hierarchical, same k",0.8918597098939164,1.0

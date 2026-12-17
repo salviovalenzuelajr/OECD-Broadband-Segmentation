@@ -1,0 +1,52 @@
+{
+  "selected_model": "kmeans",
+  "k": 2,
+  "silhouette": 0.21915250098884884,
+  "davies_bouldin": 1.6384361173437072,
+  "calinski_harabasz": 11.743443098642123,
+  "stability_ari": 0.8864943298934888,
+  "segment_sizes": {
+    "0": 22,
+    "1": 15
+  },
+  "features": [
+    "fixed_per100",
+    "cable_share",
+    "fibre_share",
+    "wireless_per100",
+    "d_fixed_per100",
+    "d_fibre_per100",
+    "d_wireless_per100"
+  ],
+  "robustness": {
+    "all 8 features (incl. dsl_share)": {
+      "ari_vs_final": 1.0,
+      "n_changed": 0
+    },
+    "robust scaling (median/IQR)": {
+      "ari_vs_final": 0.6036786583716527,
+      "n_changed": 4
+    },
+    "quantile-rank transform": {
+      "ari_vs_final": 0.6036786583716527,
+      "n_changed": 4
+    },
+    "levels only (no growth features)": {
+      "ari_vs_final": 0.7896702939743382,
+      "n_changed": 2
+    },
+    "excluding Poland (imputed row)": {
+      "ari_vs_final": 0.8888888888888888,
+      "n_changed": 1
+    },
+    "Ward hierarchical, same k": {
+      "ari_vs_final": 0.8918597098939164,
+      "n_changed": 1
+    }
+  },
+  "low_confidence_countries": [
+    "CHE",
+    "PRT"
+  ],
+  "mean_assignment_confidence": 0.9760810810810809
+}

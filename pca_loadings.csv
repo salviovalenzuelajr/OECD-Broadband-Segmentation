@@ -1,0 +1,8 @@
+,PC1,PC2
+fixed_per100,0.289,-0.296
+cable_share,-0.407,0.082
+fibre_share,0.549,0.07
+wireless_per100,0.318,0.506
+d_fixed_per100,-0.294,-0.448
+d_fibre_per100,0.493,-0.26
+d_wireless_per100,-0.136,0.614

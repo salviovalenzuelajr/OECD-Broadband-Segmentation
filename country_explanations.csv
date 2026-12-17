@@ -1,0 +1,38 @@
+country,segment,top_drivers,p_segment1,silhouette
+AUS,0,"Change in fibre per 100, Fibre share of fixed",0.0,0.1338447629146482
+AUT,0,"Fibre share of fixed, Change in fibre per 100",0.005,0.2870080296294423
+BEL,0,"Fibre share of fixed, Change in fibre per 100",0.0,0.3557683109539888
+CAN,0,"Cable share of fixed, Fibre share of fixed",0.0,0.2723916083077926
+CHE,0,"Fibre share of fixed, Wireless broadband subs per 100",0.315,0.0277449394645965
+CHL,0,"Cable share of fixed, Fixed broadband subs per 100",0.0,0.2188500059150566
+COL,0,"Cable share of fixed, Wireless broadband subs per 100",0.0,0.3190751276178157
+CZE,0,"Change in fixed per 100 (2018Q2-2020Q2), Change in fibre per 100",0.0,0.2003055583909883
+DEU,0,"Fibre share of fixed, Change in fibre per 100",0.0,0.3063428909773755
+DNK,1,"Wireless broadband subs per 100, Fixed broadband subs per 100",0.995,0.1116335814424814
+ESP,1,"Change in fibre per 100, Fibre share of fixed",0.995,0.3364445711051387
+EST,1,"Wireless broadband subs per 100, Fibre share of fixed",1.0,0.1067727744907585
+FIN,1,"Wireless broadband subs per 100, Fibre share of fixed",0.995,0.1762745440007197
+FRA,1,"Change in fibre per 100, Fixed broadband subs per 100",0.98,0.1450917956413633
+GBR,0,"Fibre share of fixed, Change in fibre per 100",0.0,0.2261483066716682
+GRC,0,"Fibre share of fixed, Change in fibre per 100",0.0,0.2491607539894998
+HUN,0,"Cable share of fixed, Wireless broadband subs per 100",0.0,0.2886126422731662
+IRL,0,"Fibre share of fixed, Fixed broadband subs per 100",0.0,0.2026452707275117
+ISL,1,"Change in fibre per 100, Fibre share of fixed",0.995,0.318747828511543
+ISR,0,"Fibre share of fixed, Change in fibre per 100",0.015,0.1138008904803861
+ITA,0,"Fibre share of fixed, Change in fibre per 100",0.0,0.2696549839811931
+JPN,1,"Fibre share of fixed, Wireless broadband subs per 100",1.0,0.2450707956105528
+KOR,1,"Fibre share of fixed, Fixed broadband subs per 100",0.995,0.3087720910232375
+LTU,1,"Fibre share of fixed, Cable share of fixed",1.0,0.1480038744918108
+LUX,1,"Change in fibre per 100, Cable share of fixed",1.0,0.2236034322422139
+LVA,1,"Fibre share of fixed, Cable share of fixed",1.0,0.1596749110562894
+MEX,0,"Fixed broadband subs per 100, Wireless broadband subs per 100",0.0,0.309319710581704
+NLD,0,"Fibre share of fixed, Cable share of fixed",0.0,0.1329643244966156
+NOR,1,"Change in fibre per 100, Fibre share of fixed",0.99,0.2659601762094749
+NZL,1,"Change in fibre per 100, Fibre share of fixed",0.995,0.3161251290691919
+POL,0,"Fixed broadband subs per 100, Fibre share of fixed",0.01,0.2211643161396009
+PRT,1,"Change in fibre per 100, Fibre share of fixed",0.47,0.0212894607017297
+SVK,0,"Change in fixed per 100 (2018Q2-2020Q2), Wireless broadband subs per 100",0.0,0.1676112559311571
+SVN,0,"Wireless broadband subs per 100, Fixed broadband subs per 100",0.0,0.1257951131559957
+SWE,1,"Fibre share of fixed, Change in fibre per 100",0.995,0.3707959377701746
+TUR,0,"Change in fibre per 100, Fixed broadband subs per 100",0.0,0.2455465326181172
+USA,0,"Cable share of fixed, Fibre share of fixed",0.005,0.1806262980024073

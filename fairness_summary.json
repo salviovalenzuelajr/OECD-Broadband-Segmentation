@@ -1,0 +1,32 @@
+{
+  "summary": [
+    {
+      "demographic_parity_diff": 0.5,
+      "disparate_impact_ratio": 0.0,
+      "attribute": "region",
+      "perm_p_value": 0.14577084583083383,
+      "min_group_n": 5
+    },
+    {
+      "demographic_parity_diff": 0.4411764705882353,
+      "disparate_impact_ratio": 0.0,
+      "attribute": "income_group",
+      "perm_p_value": 0.25674865026994603,
+      "min_group_n": 3
+    },
+    {
+      "demographic_parity_diff": 0.5833333333333334,
+      "disparate_impact_ratio": 0.2222222222222222,
+      "attribute": "pop_tier",
+      "perm_p_value": 0.011397720455908818,
+      "min_group_n": 12
+    }
+  ],
+  "coverage_missing_by_region": {
+    "Americas": 0.0,
+    "Asia-Pacific & Middle East": 0.0,
+    "Europe": 0.11538461538461539
+  },
+  "countries_in_segment1": 0.40540540540540543,
+  "population_in_segment1": 0.2517426236143118
+}

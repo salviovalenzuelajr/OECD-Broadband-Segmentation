@@ -1,0 +1,43 @@
+{
+  "rows": 3811,
+  "countries": 37,
+  "variables": 23,
+  "periods": [
+    "2018-Q2",
+    "2018-Q4",
+    "2019-Q2",
+    "2019-Q4",
+    "2020-Q2"
+  ],
+  "missing_values": 1,
+  "duplicate_keys": 0,
+  "rows_missing_unit": 411,
+  "n_features_candidate": 8,
+  "high_corr_pairs": [
+    [
+      "dsl_share",
+      "fibre_share",
+      -0.71
+    ]
+  ],
+  "features_selected": [
+    "fixed_per100",
+    "cable_share",
+    "fibre_share",
+    "wireless_per100",
+    "d_fixed_per100",
+    "d_fibre_per100",
+    "d_wireless_per100"
+  ],
+  "pca_var_pc1_pc2": 0.5386312280388663,
+  "pca_components_90pct": 6,
+  "tech_imputed_countries": [
+    "GRC",
+    "ITA",
+    "POL"
+  ],
+  "core_missing_countries": [
+    "POL"
+  ],
+  "clustering_tendency_hopkins": 0.5843722601616376
+}
